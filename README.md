@@ -24,8 +24,7 @@ Siga estes passos para rodar o jogo na sua máquina:
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/IsabelleNascimento/](https://github.com/IsabelleNascimento/){Seu-Usuario}/FlappyBird-Pygame-Project.git
-    cd FlappyBird-Pygame-Project
+    git clone [https://github.com/IsabelleNascimento/]
     ```
 
 2.  **Instale as dependências:**
